@@ -1,0 +1,16 @@
+[project]
+name = "logstats"
+version = "0.1.0"
+description = "Per-job p50/p90 and error counts from a job-log CSV"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+logstats = "logstats.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
