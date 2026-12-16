@@ -1,0 +1,13 @@
+[project]
+name = "mathcheck"
+version = "0.1.0"
+description = "Linear regression three ways, with a gradient check"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

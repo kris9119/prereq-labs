@@ -8,8 +8,12 @@ Every exercise uses **synthetic data only**.
 | 0 | Python basics | [`phase0/logstats`](phase0/logstats) | CSV → per-job p50/p90 + errors, installable CLI, 5 pytest tests | ⏳ |
 | 0 | Git & GitHub | this repo's PRs | branch → PR → green CI → squash merge → tag `v0.1.0` | ⏳ |
 | 0 | Linux & WSL2 | [`phase0/lab-check`](phase0/lab-check) | one-command health check of the local AI lab, shellcheck-clean | ⏳ |
+| 0.5 | NumPy & pandas | [`phase05/jobframe`](phase05/jobframe) | clean → join → pivot: build-over-build p90 per job, worst 10-minute window | ⏳ |
+| 0.5 | Linear algebra & calculus | [`phase05/mathcheck`](phase05/mathcheck) | linear regression three ways + a gradient check, numpy only | ⏳ |
+| 0.5 | Probability & statistics | [`phase05/abtest`](phase05/abtest) | is build B really slower? bootstrap, permutation test, Bonferroni | ⏳ |
+| 0.5 | PyTorch basics | [`phase05/tinytorch`](phase05/tinytorch) | first training loop: SLA-miss classifier, train/validate/checkpoint | ⏳ |
 
-CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs the Python tests and `shellcheck` on every push and pull request.
+CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs every project's tests (one job each) and `shellcheck` on every push and pull request.
 
 ## Run it
 

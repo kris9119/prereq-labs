@@ -1,0 +1,23 @@
+[project]
+name = "tinytorch"
+version = "0.1.0"
+description = "A first PyTorch training loop: will a job miss its SLA?"
+requires-python = ">=3.12"
+dependencies = ["torch>=2.4", "numpy>=2"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# CPU build of PyTorch: small and fast to install (CI and these exercises).
+# L3 switches to the CUDA build for the GPU.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

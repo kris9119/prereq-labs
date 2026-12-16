@@ -4,9 +4,13 @@ on:
   pull_request:
 
 jobs:
-  logstats:
+  python:
     runs-on: ubuntu-latest
-    defaults: { run: { working-directory: phase0/logstats } }
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [phase0/logstats, phase05/jobframe, phase05/mathcheck, phase05/abtest, phase05/tinytorch]
+    defaults: { run: { working-directory: "${{ matrix.project }}" } }
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6

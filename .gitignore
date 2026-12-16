@@ -6,3 +6,4 @@ __pycache__/
 *.kdbx
 phase0/logstats/data/
 phase0/logstats/summary.json
+phase05/*/data/
